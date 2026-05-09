@@ -1,0 +1,136 @@
+.p-logo{
+    width: 40px;
+    
+}
+
+.carousel-caption{
+    margin-bottom: 20%;
+    font-size: x-large;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+
+.modal-body {
+    margin: 20px auto;
+    width: 100%;
+    max-width: 500px;
+    background-color:#4FC99A;
+}
+
+.form-btn{
+    cursor: pointer;
+    background-color:#145119;
+    padding: 15px;
+    width: 60%;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    font: inherit;
+    margin-top: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: medium;
+
+}
+.form-btn:hover{
+   color: red;
+    background-color:  #F48FB1;
+}
+    
+.ready{
+    background-color: #4FC99A;
+    text-align: center;
+    margin-bottom: 20px;
+    margin: 3px;
+}
+.col-5{
+    justify-content: center;
+    padding: 30px 40px;
+    margin: 50px;
+    
+}
+
+.col-3{
+    margin-top: 30px;
+    margin: 90px;
+    display: grid;
+  gap: inherit;
+  display: block;
+  margin-left: 15%;
+}
+
+.filter-logo{
+    width: 100px;
+}
+
+
+
+.FAQ{
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 50px;
+    background-color:#4AC6D6;
+    padding: 40px;
+
+}
+.package{
+    margin-top: 40px;
+    margin: 3px;
+}
+
+.h-package{
+    text-align: center;
+    margin-top: 40px;
+
+}
+.package{
+    background-color: #F48FB1;
+}
+
+.copyright {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid rgb(235, 234, 234);
+    padding: 20px;
+    align-items: center;
+}
+
+ .copyright p {
+    margin: 0;
+    font-size: 12px;
+ }
+.dev{
+    color: #991EBE;
+
+}
+
+
+@media (max-width: 600px) {
+  body {
+    overflow-x: hidden; /* Only hide horizontal scroll */
+    margin: 0;
+    padding: 0;
+  }
+
+  .carousel-caption {
+    font-size: 16px;
+    margin-bottom: 10%;
+  }
+
+  .card {
+    width: 100% !important;
+    margin-bottom: 20px;
+  }
+
+  .row {
+    margin: 0;
+    padding: 0;
+  }
+
+  .d-flex {
+    flex-direction: column;
+    align-items: center;
+  }
+}
